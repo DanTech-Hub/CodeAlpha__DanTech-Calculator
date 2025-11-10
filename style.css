@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #0f0f1a, #000);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  color: #fff;
+}
+
+/* 👇 Brand text */
+.brand {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  letter-spacing: 1px;
+}
+
+.calculator {
+  background: rgba(15, 15, 30, 0.8);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.3);
+  width: 320px;
+  backdrop-filter: blur(10px);
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  font-size: 26px;
+  text-align: right;
+  border: none;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding-right: 10px;
+  margin-bottom: 20px;
+  color: #0ff;
+  box-shadow: 0 0 10px #0ff;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  color: #fff;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+.btn:hover {
+  background: rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 20px #0ff;
+}
+
+.operator {
+  color: #ff00ff;
+  box-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+}
+
+.operator:hover {
+  background: rgba(255, 0, 255, 0.2);
+  box-shadow: 0 0 25px #f0f;
+}
+
+.equal {
+  grid-column: span 4;
+  background: rgba(0, 255, 100, 0.3);
+  color: #00ff99;
+  font-weight: 600;
+  font-size: 22px;
+  box-shadow: 0 0 20px #00ff99;
+}
+
+.equal:hover {
+  background: rgba(0, 255, 100, 0.5);
+  box-shadow: 0 0 30px #00ff99;
+}
+
+#clear {
+  color: #ff4444;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+#clear:hover {
+  background: rgba(255, 0, 0, 0.2);
+  box-shadow: 0 0 25px #f33;
+}
+
+/* ✅ Mobile Responsiveness */
+@media (max-width: 480px) {
+  .calculator {
+    width: 95%;
+    padding: 15px;
+  }
+
+  #display {
+    height: 50px;
+    font-size: 20px;
+    padding-right: 8px;
+  }
+
+  .btn {
+    font-size: 18px;
+    padding: 12px;
+  }
+
+  .brand {
+    font-size: 1rem;
+    top: 10px;
+    left: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  #display {
+    font-size: 18px;
+    height: 45px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .brand {
+    font-size: 0.9rem;
+  }
+}
